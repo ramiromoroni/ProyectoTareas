@@ -1,0 +1,145 @@
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## Visual Studio Code
+.vscode/
+
+## NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+!**/[Pp]ackages/repositories.config
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## IIS
+[Ii][Ii][Ss][Ee][Xx][Pp][Rr][Ee][Ss][Ss]/
+
+## Resharper/JetBrains Rider
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+.idea/
+*.sln.iml
+
+## DotCover
+*.dotCover
+
+## Azure
+.csx/
+*.build.csdef
+
+## Entity Framework
+*Migrations/obj/
+
+## StyleCop
+StyleCopReport.xml
+
+## Files built by Visual Studio
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlh
+*.tli
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*_i.asm
+*_p.asm
+*.cachefile
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publishsettings
+orleans.codegen.cs
+
+## Others
+*.svclog
+*.scc
+ipch/
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.e2e
+*.cfg
+*.coverage
+*.coveragexml
+*.ncb
+*.opensdf
+*.sdf
+*.cache
+*.db
+*.opendb
+*.pidb
+*.svd
+*.suo
+*.xproj.user
+*.vcxproj.user
+*.vcxproj.filters
+*.js.map
+*.tsbuildinfo
+
+## Node (if present)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Logs
+*.log
+logs/
+
+## Publish outputs
+**/wwwroot/lib/
+**/App_Data/
+**/Areas/**/Views/**/bin/
+**/bin/**
+**/obj/**
+
+## Rider / JetBrains
+.idea/
+*.iml
+
+## Mac files
+.DS_Store
+
+## Windows image cache
+Thumbs.db
+Thumbs.db:encryptable
+
+## Temporary files
+~$*
+*.tmp
+*.temp
+$tf/
